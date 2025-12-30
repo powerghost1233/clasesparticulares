@@ -1,0 +1,991 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Clases Particulares Premium — David Milán Academy</title>
+  <meta name="description" content="Clases particulares élite de Matemáticas, Física, Química y Electrónica (ESO, Bachillerato, Universidad e Ingeniería). Metodología premium, seguimiento profesional y sesiones online." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Clases Particulares Premium — David Milán Academy" />
+  <meta property="og:description" content="Formación élite, calidad premium: ESO, Bachillerato, Universidad e Ingeniería. Sesiones online, seguimiento y metodología de alto rendimiento." />
+  <meta property="og:type" content="website" />
+
+  <style>
+    :root{
+      --bg:#070707;
+      --panel:rgba(255,255,255,.04);
+      --panel2:rgba(255,255,255,.06);
+      --line:rgba(255,255,255,.08);
+      --gold:#d4af37;
+      --gold2:#f6d58b;
+      --text:rgba(255,255,255,.92);
+      --muted:rgba(255,255,255,.68);
+      --shadow:0 18px 55px rgba(0,0,0,.65);
+      --radius:18px;
+      --max:1120px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--text);
+      background:
+        radial-gradient(900px 520px at 18% 10%, rgba(212,175,55,.18), transparent 55%),
+        radial-gradient(800px 460px at 84% 30%, rgba(246,213,139,.12), transparent 60%),
+        radial-gradient(700px 420px at 50% 95%, rgba(212,175,55,.10), transparent 55%),
+        var(--bg);
+      overflow-x:hidden;
+    }
+
+    a{color:inherit}
+    .container{max-width:var(--max); margin:0 auto; padding: 0 18px;}
+    .pill{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding:10px 14px;
+      border-radius:999px;
+      background: rgba(255,255,255,.03);
+      border:1px solid rgba(212,175,55,.22);
+      color: rgba(255,255,255,.78);
+      backdrop-filter: blur(10px);
+      font-weight:700;
+      letter-spacing:.01em;
+      font-size: 13px;
+    }
+    .dot{
+      width:8px;height:8px;border-radius:999px;
+      background: linear-gradient(180deg, var(--gold2), var(--gold));
+      box-shadow: 0 0 0 3px rgba(212,175,55,.15);
+    }
+
+    /* NAV */
+    .nav{
+      position: sticky;
+      top:0;
+      z-index: 50;
+      background: rgba(7,7,7,.65);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255,255,255,.06);
+    }
+    .nav-inner{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding: 12px 0;
+      gap: 12px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:12px;
+      text-decoration:none;
+    }
+    .logo{
+      width:40px; height:40px; border-radius:14px;
+      display:grid; place-items:center;
+      background: linear-gradient(145deg, rgba(212,175,55,.20), rgba(255,255,255,.03));
+      border:1px solid rgba(212,175,55,.30);
+      box-shadow: 0 10px 30px rgba(0,0,0,.35);
+      font-weight:900;
+      color: var(--gold2);
+      letter-spacing:.06em;
+    }
+    .brand-text{
+      display:flex; flex-direction:column; line-height:1.05;
+    }
+    .brand-text strong{font-size:14px; letter-spacing:.02em;}
+    .brand-text span{font-size:12.5px; color: var(--muted); margin-top:4px;}
+
+    .nav-links{
+      display:flex; align-items:center; gap: 14px; flex-wrap:wrap;
+    }
+    .nav-links a{
+      text-decoration:none;
+      color: rgba(255,255,255,.78);
+      font-weight:800;
+      font-size: 13px;
+      padding: 10px 12px;
+      border-radius: 999px;
+      border:1px solid transparent;
+      transition: .12s ease;
+    }
+    .nav-links a:hover{
+      border-color: rgba(212,175,55,.22);
+      background: rgba(255,255,255,.03);
+      color: rgba(255,255,255,.92);
+    }
+
+    .cta{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding: 11px 14px;
+      border-radius: 999px;
+      text-decoration:none;
+      font-weight:900;
+      font-size: 13px;
+      color: #0b0b0b;
+      background: linear-gradient(180deg, var(--gold2), var(--gold));
+      border: 1px solid rgba(255,215,128,.65);
+      box-shadow: 0 14px 40px rgba(0,0,0,.45);
+      transition: transform .12s ease, filter .12s ease;
+      white-space:nowrap;
+    }
+    .cta:hover{ transform: translateY(-1px); filter: brightness(1.04); }
+    .cta:active{ transform: translateY(0); }
+
+    .ghost{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding: 11px 14px;
+      border-radius: 999px;
+      text-decoration:none;
+      font-weight:900;
+      font-size: 13px;
+      color: rgba(255,255,255,.92);
+      background: rgba(255,255,255,.03);
+      border: 1px solid rgba(212,175,55,.22);
+      transition: transform .12s ease, border-color .12s ease, background .12s ease;
+      white-space:nowrap;
+    }
+    .ghost:hover{ transform: translateY(-1px); border-color: rgba(246,213,139,.42); background: rgba(255,255,255,.04); }
+    .ghost:active{ transform: translateY(0); }
+
+    /* HERO */
+    .hero{
+      padding: 54px 0 22px;
+    }
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+    .hero-left{
+      background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.03));
+      border:1px solid rgba(255,255,255,.08);
+      border-radius: calc(var(--radius) + 10px);
+      padding: 28px 22px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow:hidden;
+    }
+    .hero-left::before{
+      content:"";
+      position:absolute; inset:-30%;
+      background: radial-gradient(700px 240px at 20% 0%, rgba(246,213,139,.18), transparent 55%);
+      opacity:.75;
+      pointer-events:none;
+      transform: rotate(-8deg);
+    }
+    .hero h1{
+      margin: 14px 0 0;
+      font-size: 40px;
+      line-height: 1.05;
+      letter-spacing: -.02em;
+      position:relative;
+    }
+    .hero h1 .gold{
+      background: linear-gradient(180deg, var(--gold2), var(--gold));
+      -webkit-background-clip:text;
+      background-clip:text;
+      color: transparent;
+    }
+    .hero p{
+      margin: 14px 0 0;
+      color: rgba(255,255,255,.74);
+      font-size: 15.5px;
+      line-height: 1.6;
+      position:relative;
+    }
+    .hero-actions{
+      display:flex;
+      gap: 12px;
+      flex-wrap:wrap;
+      margin-top: 18px;
+      position:relative;
+    }
+
+    .hero-badges{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      margin-top: 18px;
+      position:relative;
+    }
+    .mini-badge{
+      padding: 10px 12px;
+      border-radius: 999px;
+      border:1px solid rgba(255,255,255,.08);
+      background: rgba(0,0,0,.18);
+      color: rgba(255,255,255,.74);
+      font-weight:800;
+      font-size: 13px;
+    }
+
+    /* Side card */
+    .hero-right{
+      display:grid;
+      gap: 14px;
+    }
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.03));
+      border:1px solid rgba(255,255,255,.08);
+      border-radius: calc(var(--radius) + 10px);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+    .card-head{
+      padding: 18px 18px 12px;
+      border-bottom: 1px solid rgba(255,255,255,.06);
+    }
+    .card-head strong{
+      display:block;
+      font-size: 14px;
+      letter-spacing:.02em;
+    }
+    .card-head span{
+      display:block;
+      margin-top: 6px;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .card-body{ padding: 16px 18px 18px; }
+    .list{
+      display:grid;
+      gap: 10px;
+    }
+    .li{
+      display:flex;
+      gap: 10px;
+      align-items:flex-start;
+      padding: 12px 12px;
+      border-radius: 16px;
+      background: rgba(255,255,255,.03);
+      border:1px solid rgba(212,175,55,.14);
+    }
+    .li b{ font-size: 13px; }
+    .li p{
+      margin: 2px 0 0;
+      color: rgba(255,255,255,.70);
+      font-size: 12.7px;
+      line-height: 1.45;
+    }
+    .check{
+      width:28px;height:28px;border-radius:12px;
+      display:grid; place-items:center;
+      background: rgba(212,175,55,.14);
+      border:1px solid rgba(212,175,55,.28);
+      color: var(--gold2);
+      flex:0 0 auto;
+      margin-top: 2px;
+      font-weight: 900;
+    }
+
+    /* Sections */
+    section{ scroll-margin-top: 88px; }
+    .section{
+      padding: 22px 0;
+    }
+    .section-title{
+      display:flex;
+      align-items:flex-end;
+      justify-content:space-between;
+      gap: 14px;
+      margin: 8px 0 14px;
+      flex-wrap:wrap;
+    }
+    .section-title h2{
+      margin:0;
+      font-size: 22px;
+      letter-spacing: -.01em;
+    }
+    .section-title p{
+      margin:0;
+      color: rgba(255,255,255,.70);
+      font-size: 13.5px;
+      line-height: 1.45;
+      max-width: 680px;
+    }
+
+    .grid-4{
+      display:grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+    .grid-3{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    .grid-2{
+      display:grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .tile{
+      background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.03));
+      border:1px solid rgba(255,255,255,.08);
+      border-radius: calc(var(--radius) + 8px);
+      box-shadow: 0 16px 40px rgba(0,0,0,.45);
+      padding: 16px 16px;
+      position:relative;
+      overflow:hidden;
+      min-height: 120px;
+    }
+    .tile::before{
+      content:"";
+      position:absolute; inset:-40%;
+      background: radial-gradient(520px 200px at 20% 0%, rgba(246,213,139,.14), transparent 55%);
+      opacity:.9;
+      pointer-events:none;
+    }
+    .tile .top{
+      display:flex; align-items:center; justify-content:space-between;
+      gap: 10px;
+      position:relative;
+    }
+    .tag{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding: 8px 10px;
+      border-radius: 999px;
+      border:1px solid rgba(212,175,55,.20);
+      background: rgba(0,0,0,.18);
+      color: rgba(255,255,255,.74);
+      font-weight: 900;
+      font-size: 12px;
+      letter-spacing:.02em;
+      white-space:nowrap;
+    }
+    .tile h3{
+      margin: 12px 0 6px;
+      font-size: 16px;
+      letter-spacing:.01em;
+      position:relative;
+    }
+    .tile p{
+      margin:0;
+      color: rgba(255,255,255,.70);
+      font-size: 13px;
+      line-height: 1.5;
+      position:relative;
+    }
+
+    /* Methodology */
+    .method{
+      display:grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 12px;
+    }
+    .steps{
+      display:grid;
+      gap: 10px;
+    }
+    .step{
+      display:flex;
+      gap: 12px;
+      padding: 14px 14px;
+      border-radius: 18px;
+      background: rgba(255,255,255,.03);
+      border:1px solid rgba(212,175,55,.16);
+    }
+    .num{
+      width:34px;height:34px;border-radius:14px;
+      display:grid; place-items:center;
+      background: linear-gradient(180deg, rgba(246,213,139,.22), rgba(212,175,55,.12));
+      border:1px solid rgba(246,213,139,.35);
+      color: var(--gold2);
+      font-weight: 900;
+      flex: 0 0 auto;
+    }
+    .step b{ display:block; font-size: 13.5px; }
+    .step span{ display:block; margin-top:4px; color: rgba(255,255,255,.70); font-size: 12.7px; line-height:1.45; }
+
+    /* Pricing-like */
+    .plan{
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border: 1px solid rgba(246,213,139,.22);
+      border-radius: calc(var(--radius) + 10px);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+    .plan-top{
+      padding: 18px 18px 14px;
+      border-bottom: 1px solid rgba(255,255,255,.06);
+      display:flex;
+      align-items:flex-start;
+      justify-content:space-between;
+      gap: 12px;
+      flex-wrap:wrap;
+    }
+    .plan-top h3{
+      margin:0;
+      font-size: 16px;
+      letter-spacing:.01em;
+    }
+    .plan-top p{
+      margin: 8px 0 0;
+      color: rgba(255,255,255,.70);
+      font-size: 12.8px;
+      line-height: 1.5;
+      max-width: 560px;
+    }
+    .plan-body{ padding: 14px 18px 18px; }
+    .bullets{
+      display:grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+      list-style:none;
+    }
+    .bullets li{
+      display:flex; gap: 10px; align-items:flex-start;
+      padding: 12px 12px;
+      border-radius: 16px;
+      background: rgba(255,255,255,.03);
+      border:1px solid rgba(255,255,255,.06);
+    }
+    .bullets li i{
+      width:26px;height:26px;border-radius:11px;
+      display:grid; place-items:center;
+      background: rgba(212,175,55,.14);
+      border:1px solid rgba(212,175,55,.26);
+      color: var(--gold2);
+      flex:0 0 auto;
+      font-style: normal;
+      font-weight: 900;
+      margin-top: 2px;
+    }
+    .bullets li span{
+      color: rgba(255,255,255,.74);
+      font-size: 12.8px;
+      line-height: 1.45;
+      display:block;
+    }
+
+    /* Contact */
+    .contact{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      align-items: stretch;
+    }
+    .contact .tile{ min-height: unset; }
+    .contact .tile p{ margin-top: 6px; }
+
+    /* Footer */
+    .footer{
+      padding: 26px 0 30px;
+      color: rgba(255,255,255,.60);
+      font-size: 12.8px;
+      line-height: 1.6;
+      border-top: 1px solid rgba(255,255,255,.06);
+      margin-top: 18px;
+    }
+    .footer a{ color: rgba(246,213,139,.9); text-decoration:none; }
+    .footer a:hover{ text-decoration:underline; }
+
+    /* Floating bar */
+    .floating-bar{
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 12px;
+      z-index: 999;
+      padding: 8px;
+      border-radius: 999px;
+      background: rgba(0,0,0,.38);
+      border: 1px solid rgba(255,255,255,.08);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 14px 40px rgba(0,0,0,.55);
+    }
+    .floating-btn{
+      display:flex;
+      align-items:center;
+      gap: 10px;
+      padding: 12px 16px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 900;
+      font-size: 14px;
+      color: #0b0b0b;
+      background: linear-gradient(180deg, var(--gold2), var(--gold));
+      border: 1px solid rgba(255,215,128,.65);
+      transition: transform .12s ease, filter .12s ease;
+      user-select:none;
+      white-space:nowrap;
+    }
+    .floating-btn:hover{ transform: translateY(-1px); filter: brightness(1.05); }
+    .floating-btn:active{ transform: translateY(0px); }
+    .floating-ico{
+      width: 24px; height: 24px;
+      display:grid; place-items:center;
+      border-radius: 8px;
+      background: rgba(0,0,0,.12);
+      border: 1px solid rgba(0,0,0,.18);
+    }
+
+    /* Responsive */
+    @media (max-width: 980px){
+      .hero-grid{ grid-template-columns: 1fr; }
+      .method{ grid-template-columns: 1fr; }
+      .grid-4{ grid-template-columns: repeat(2, 1fr); }
+      .grid-3{ grid-template-columns: 1fr; }
+      .grid-2{ grid-template-columns: 1fr; }
+      .contact{ grid-template-columns: 1fr; }
+      .hero h1{ font-size: 34px; }
+    }
+    @media (max-width: 520px){
+      .nav-links{ display:none; }
+      .hero h1{ font-size: 30px; }
+      .bullets{ grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- NAV -->
+  <div class="nav">
+    <div class="container">
+      <div class="nav-inner">
+        <a class="brand" href="#top" aria-label="Inicio">
+          <div class="logo">DM</div>
+          <div class="brand-text">
+            <strong>David Milán Academy</strong>
+            <span>Clases Particulares • Categoría Élite</span>
+          </div>
+        </a>
+
+        <div class="nav-links" aria-label="Navegación">
+          <a href="#asignaturas">Asignaturas</a>
+          <a href="#metodologia">Metodología</a>
+          <a href="#premium">Calidad premium</a>
+          <a href="#agendar">Agendar</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+
+        <a class="cta" href="#agendar" aria-label="Agendar sesión">
+          📅 Agendar sesión
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <header id="top" class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-left">
+          <span class="pill"><span class="dot"></span> Formación élite · Calidad premium · Online</span>
+          <h1>
+            Clases particulares <span class="gold">de alto rendimiento</span>
+            para ESO, Bachillerato y Universidad
+          </h1>
+          <p>
+            En <b>David Milán Academy</b> trabajamos con un estándar profesional: diagnóstico real del nivel, plan de mejora medible y
+            sesiones diseñadas para que el alumno <b>comprenda, domine y resuelva</b> con seguridad.
+            Metodología exigente, clara y eficaz — sin improvisación.
+          </p>
+
+          <div class="hero-actions">
+            <a class="cta" href="#agendar">📅 Agendar sesiones online</a>
+            <a class="ghost" href="#metodologia">🧠 Ver metodología</a>
+            <a class="ghost" href="#asignaturas">📚 Ver asignaturas</a>
+          </div>
+
+          <div class="hero-badges" aria-label="Ventajas rápidas">
+            <span class="mini-badge">Seguimiento semanal</span>
+            <span class="mini-badge">Plan personalizado</span>
+            <span class="mini-badge">Material premium</span>
+            <span class="mini-badge">Resultados medibles</span>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="card">
+            <div class="card-head">
+              <strong>Qué obtienes (en serio)</strong>
+              <span>Un sistema profesional para avanzar rápido sin lagunas.</span>
+            </div>
+            <div class="card-body">
+              <div class="list">
+                <div class="li">
+                  <div class="check">✓</div>
+                  <div>
+                    <b>Diagnóstico inicial</b>
+                    <p>Detectamos lagunas, errores típicos y bloqueos. Nada de “más de lo mismo”.</p>
+                  </div>
+                </div>
+                <div class="li">
+                  <div class="check">✓</div>
+                  <div>
+                    <b>Plan de trabajo y objetivos</b>
+                    <p>Ruta de mejora con metas semanales y control de progreso.</p>
+                  </div>
+                </div>
+                <div class="li">
+                  <div class="check">✓</div>
+                  <div>
+                    <b>Entrenamiento de examen</b>
+                    <p>Velocidad, precisión y estrategia: lo que puntúa, sin adornos.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <strong>Para quién es</strong>
+              <span>Si quieres calidad real y método, encajas.</span>
+            </div>
+            <div class="card-body">
+              <div class="list">
+                <div class="li">
+                  <div class="check">★</div>
+                  <div>
+                    <b>ESO y Bachillerato</b>
+                    <p>Subir nota, recuperar con cabeza, y construir base sólida.</p>
+                  </div>
+                </div>
+                <div class="li">
+                  <div class="check">★</div>
+                  <div>
+                    <b>Universidad e Ingeniería</b>
+                    <p>Asignaturas duras, resolución avanzada y enfoque técnico.</p>
+                  </div>
+                </div>
+                <div class="li">
+                  <div class="check">★</div>
+                  <div>
+                    <b>Perfil exigente</b>
+                    <p>Si te tomas esto en serio, te acompañamos a nivel premium.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ASIGNATURAS -->
+  <section id="asignaturas" class="section">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>Asignaturas</h2>
+          <p>Programas adaptados a tu curso, tu nivel y tu objetivo (aprobar, subir nota o excelencia).</p>
+        </div>
+      </div>
+
+      <div class="grid-4">
+        <article class="tile">
+          <div class="top">
+            <span class="tag"><span class="dot"></span> ESO · Bachiller</span>
+            <span class="tag">Elite</span>
+          </div>
+          <h3>Matemáticas</h3>
+          <p>Base sólida, problemas tipo examen, y estrategia de resolución para subir nota de forma estable.</p>
+        </article>
+
+        <article class="tile">
+          <div class="top">
+            <span class="tag"><span class="dot"></span> ESO · Bachiller</span>
+            <span class="tag">Premium</span>
+          </div>
+          <h3>Física</h3>
+          <p>Comprensión real + práctica inteligente: modelos, ejercicios y control de errores.</p>
+        </article>
+
+        <article class="tile">
+          <div class="top">
+            <span class="tag"><span class="dot"></span> ESO · Bachiller</span>
+            <span class="tag">Premium</span>
+          </div>
+          <h3>Química</h3>
+          <p>Conceptos claros, método de ejercicio y repaso. Nada de memorizar sin entender.</p>
+        </article>
+
+        <article class="tile">
+          <div class="top">
+            <span class="tag"><span class="dot"></span> Bachiller · Técnica</span>
+            <span class="tag">Elite</span>
+          </div>
+          <h3>Electrónica</h3>
+          <p>Fundamentos, circuitos, análisis y práctica orientada a resultados y a proyectos.</p>
+        </article>
+      </div>
+
+      <div style="height:12px"></div>
+
+      <div class="grid-2">
+        <article class="tile">
+          <div class="top">
+            <span class="tag"><span class="dot"></span> Universidad</span>
+            <span class="tag">Avanzado</span>
+          </div>
+          <h3>Universidad (Ciencias)</h3>
+          <p>Cálculo, álgebra, física universitaria, química universitaria: rigor y claridad.</p>
+        </article>
+
+        <article class="tile">
+          <div class="top">
+            <span class="tag"><span class="dot"></span> Ingeniería</span>
+            <span class="tag">Élite</span>
+          </div>
+          <h3>Ingeniería</h3>
+          <p>Asignaturas exigentes y enfoque técnico: resolución, método y preparación seria.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- METODOLOGÍA -->
+  <section id="metodologia" class="section">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>Metodología elitista (pero humana)</h2>
+          <p>Esto no es “dar clase”: es un sistema de alto rendimiento con foco en resultados, comprensión y dominio.</p>
+        </div>
+      </div>
+
+      <div class="method">
+        <div class="tile">
+          <div class="top">
+            <span class="tag"><span class="dot"></span> Sistema Premium</span>
+            <span class="tag">Medible</span>
+          </div>
+          <h3>El método David Milán Academy</h3>
+          <p>
+            Aplicamos una estructura profesional para evitar el caos típico de las clases sueltas:
+            <b>diagnóstico</b> → <b>plan</b> → <b>ejecución</b> → <b>feedback</b> → <b>consolidación</b>.
+            La clave: trabajar lo que realmente frena tu nota y entrenar como se evalúa.
+          </p>
+          <p style="margin-top:10px">
+            <b>Enfoque elitista</b> significa: estándares altos, claridad, exigencia progresiva y un acompañamiento serio.
+            Aquí se viene a <b>mejorar de verdad</b>.
+          </p>
+        </div>
+
+        <div class="tile">
+          <div class="top">
+            <span class="tag"><span class="dot"></span> Protocolo</span>
+            <span class="tag">Paso a paso</span>
+          </div>
+          <h3>Cómo trabajamos</h3>
+
+          <div class="steps" style="margin-top:10px">
+            <div class="step">
+              <div class="num">1</div>
+              <div>
+                <b>Diagnóstico & objetivo</b>
+                <span>Qué necesitas, qué te falta y a qué nota vas.</span>
+              </div>
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <div>
+                <b>Plan de ataque</b>
+                <span>Ruta clara: prioridades, ritmo y tareas.</span>
+              </div>
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <div>
+                <b>Sesión premium</b>
+                <span>Explicación + práctica + corrección en tiempo real.</span>
+              </div>
+            </div>
+            <div class="step">
+              <div class="num">4</div>
+              <div>
+                <b>Consolidación</b>
+                <span>Repetición inteligente y entrenamiento tipo examen.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CALIDAD PREMIUM -->
+  <section id="premium" class="section">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>Calidad premium (lo que marca la diferencia)</h2>
+          <p>Tu progreso no depende de “más horas”, sino de trabajar con método, precisión y seguimiento.</p>
+        </div>
+      </div>
+
+      <div class="plan">
+        <div class="plan-top">
+          <div>
+            <h3>Experiencia Élite — estándares profesionales</h3>
+            <p>
+              La formación premium se nota en los detalles: claridad, estructura, corrección de errores, control del progreso
+              y una forma de enseñar que no deja lagunas.
+            </p>
+          </div>
+          <a class="cta" href="#agendar">📅 Reservar ahora</a>
+        </div>
+
+        <div class="plan-body">
+          <ul class="bullets">
+            <li><i>✓</i><span><b>Material propio</b> y ejercicios orientados a examen.</span></li>
+            <li><i>✓</i><span><b>Corrección</b> con explicación de fallos típicos y cómo evitarlos.</span></li>
+            <li><i>✓</i><span><b>Plan semanal</b> con prioridades (lo importante primero).</span></li>
+            <li><i>✓</i><span><b>Entrenamiento</b> de velocidad, precisión y estrategia.</span></li>
+            <li><i>✓</i><span><b>Seguimiento</b> del avance y control de lagunas.</span></li>
+            <li><i>✓</i><span><b>Sesiones online</b> con calidad y estructura profesional.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AGENDAR -->
+  <section id="agendar" class="section">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>Agendar sesiones online</h2>
+          <p>Reserva tu sesión y empezamos con diagnóstico + plan. Cambia el enlace por tu Calendly o tu sistema de agenda.</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="tile">
+          <div class="top">
+            <span class="tag"><span class="dot"></span> Reserva inmediata</span>
+            <span class="tag">Online</span>
+          </div>
+          <h3>Agenda tu sesión</h3>
+          <p>Haz clic y reserva. Si prefieres, también puedes solicitar disponibilidad por WhatsApp o Telegram.</p>
+          <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:14px">
+            <a class="cta" href="https://calendly.com/tu-usuario" target="_blank" rel="noopener">📅 Abrir agenda</a>
+            <a class="ghost" href="#contacto">📩 Contacto directo</a>
+          </div>
+        </div>
+
+        <div class="tile">
+          <div class="top">
+            <span class="tag"><span class="dot"></span> Recomendación</span>
+            <span class="tag">Élite</span>
+          </div>
+          <h3>Antes de la primera sesión</h3>
+          <p>
+            Para entrar en modo premium desde el minuto uno:
+            trae 2–3 ejercicios recientes, tu temario actual y el objetivo (aprobar / subir nota / excelencia).
+            Con eso hacemos un diagnóstico rápido y un plan claro.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="section">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>Contacto directo</h2>
+          <p>Canales rápidos y profesionales. Respuesta ágil para dudas, disponibilidad y orientación inicial.</p>
+        </div>
+      </div>
+
+      <div class="contact">
+        <div class="tile">
+          <div class="top">
+            <span class="tag"><span class="dot"></span> WhatsApp</span>
+            <span class="tag">Rápido</span>
+          </div>
+          <h3>Escríbeme por WhatsApp</h3>
+          <p>Ideal para resolver dudas y cerrar horarios en minutos.</p>
+          <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:14px">
+            <a class="cta" href="https://wa.me/34684721836?text=Hola%20vengo%20desde%20David%20Mil%C3%A1n%20Academy%20y%20quiero%20informaci%C3%B3n%20sobre%20clases%20particulares%20premium" target="_blank" rel="noopener">
+              💬 Abrir WhatsApp
+            </a>
+            <a class="ghost" href="tel:+34684721836">📞 Llamar</a>
+          </div>
+        </div>
+
+        <div class="tile">
+          <div class="top">
+            <span class="tag"><span class="dot"></span> Telegram</span>
+            <span class="tag">Directo</span>
+          </div>
+          <h3>Telegram profesional</h3>
+          <p>Para quienes prefieren Telegram o mensajes más largos con contexto.</p>
+          <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:14px">
+            <a class="cta" href="https://t.me/davidmilanservicios" target="_blank" rel="noopener">✈️ Abrir Telegram</a>
+            <a class="ghost" href="#agendar">📅 Ir a agenda</a>
+          </div>
+        </div>
+      </div>
+
+      <div style="height:12px"></div>
+
+      <div class="tile">
+        <div class="top">
+          <span class="tag"><span class="dot"></span> Transparencia</span>
+          <span class="tag">Profesional</span>
+        </div>
+        <h3>Compromiso de calidad</h3>
+        <p>
+          No vendemos humo: trabajamos con método, exigencia progresiva y foco en resultados. Si buscas una clase “para salir del paso”,
+          quizá no sea lo tuyo. Si quieres un sistema serio y premium para mejorar tu nivel y tu nota, aquí encajas.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div style="display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap;">
+        <div>
+          <b style="color:rgba(255,255,255,.85)">David Milán Academy</b><br />
+          Formación élite · Clases particulares premium · Online
+        </div>
+        <div>
+          © <span id="y"></span> · <a href="#top">Volver arriba</a>
+        </div>
+      </div>
+      <div style="margin-top:10px; color:rgba(255,255,255,.50)">
+        *Esta página es informativa. Ajusta enlaces de agenda y secciones según tu operativa real.
+      </div>
+    </div>
+  </footer>
+
+  <!-- BARRA FLOTANTE (WhatsApp / Telegram) -->
+  <div class="floating-bar" aria-label="Contacto rápido">
+    <a class="floating-btn" href="https://wa.me/34684721836?text=Hola%20vengo%20desde%20David%20Mil%C3%A1n%20Academy%20y%20quiero%20informaci%C3%B3n%20sobre%20clases%20particulares%20premium" target="_blank" rel="noopener">
+      <span class="floating-ico" aria-hidden="true">💬</span> WhatsApp
+    </a>
+    <a class="floating-btn" href="https://t.me/davidmilanservicios" target="_blank" rel="noopener">
+      <span class="floating-ico" aria-hidden="true">✈️</span> Telegram
+    </a>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
